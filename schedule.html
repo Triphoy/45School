@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Расписание уроков для всех классов.">
+    <title>Современная школа | Расписание</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Логотип школы" class="logo__img">
+                    <span class="logo__text">Современная школа</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link active">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">О школе</a></li>
+                        <li class="nav__item"><a href="teachers.html" class="nav__link">Учителя</a></li>
+                        <li class="nav__item"><a href="schedule.html" class="nav__link">Расписание</a></li>
+                        <li class="nav__item"><a href="news.html" class="nav__link">Новости</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                    <div class="burger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero" style="background-image: url('images/Rectangle\ 15.jpg');">
+            <div class="container">
+                <h1 class="page-hero__title">Расписание</h1>
+            </div>
+        </section>
+
+        <section class="schedule">
+            <div class="container">
+                <div class="schedule__header">
+                    <h2 class="section-title">Расписание уроков</h2>
+                    <div class="schedule__controls">
+                        <div class="form-group">
+                            <label for="class-select" class="form-label">Выберите класс:</label>
+                            <select id="class-select" class="form-control">
+                                <option value="1">1 класс</option>
+                                <option value="2">2 класс</option>
+                                <option value="3">3 класс</option>
+                                <option value="4">4 класс</option>
+                                <option value="5">5 класс</option>
+                                <option value="6">6 класс</option>
+                                <option value="7">7 класс</option>
+                                <option value="8">8 класс</option>
+                                <option value="9">9 класс</option>
+                                <option value="10">10 класс</option>
+                                <option value="11">11 класс</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="day-select" class="form-label">День недели:</label>
+                            <select id="day-select" class="form-control">
+                                <option value="monday">Понедельник</option>
+                                <option value="tuesday">Вторник</option>
+                                <option value="wednesday">Среда</option>
+                                <option value="thursday">Четверг</option>
+                                <option value="friday">Пятница</option>
+                                <option value="saturday">Суббота</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-table">
+                    <div class="schedule-table__header">
+                        <div class="schedule-table__col">№</div>
+                        <div class="schedule-table__col">Время</div>
+                        <div class="schedule-table__col">Предмет</div>
+                        <div class="schedule-table__col">Кабинет</div>
+                        <div class="schedule-table__col">Учитель</div>
+                    </div>
+                    <div class="schedule-table__body">
+                        <!-- Заполняется JavaScript -->
+                    </div>
+                </div>
+
+                <div class="schedule-notes">
+                    <h3 class="schedule-notes__title">Примечания:</h3>
+                    <ul class="schedule-notes__list">
+                        <li class="schedule-notes__item">* - факультативное занятие</li>
+                        <li class="schedule-notes__item">Расписание может изменяться. Актуальное расписание уточняйте у классного руководителя.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="index.html" class="logo footer__logo">
+                        <img src="images/logo.png" alt="Логотип школы" class="logo__img">
+                        <span class="logo__text">Современная школа</span>
+                    </a>
+                    <p class="footer__about">Качественное образование для вашего ребенка с индивидуальным подходом.</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <address class="footer__contacts">
+                        <p>г. Москва, ул. Образцова, 123</p>
+                        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                        <p><a href="mailto:info@school.ru">info@school.ru</a></p>
+                    </address>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Часы работы</h3>
+                    <p>Пн-Пт: 8:00 - 18:00</p>
+                    <p>Сб: 9:00 - 14:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Соцсети</h3>
+                    <div class="social">
+                        <a href="#" class="social__link" aria-label="ВКонтакте">VK</a>
+                        <a href="#" class="social__link" aria-label="Telegram">TG</a>
+                        <a href="#" class="social__link" aria-label="YouTube">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2023 Современная школа. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

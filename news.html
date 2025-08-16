@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Новости и события нашей школы.">
+    <title>Современная школа | Новости</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Логотип школы" class="logo__img">
+                    <span class="logo__text">Современная школа</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link active">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">О школе</a></li>
+                        <li class="nav__item"><a href="teachers.html" class="nav__link">Учителя</a></li>
+                        <li class="nav__item"><a href="schedule.html" class="nav__link">Расписание</a></li>
+                        <li class="nav__item"><a href="news.html" class="nav__link">Новости</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                    <div class="burger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero" style="background-image: url('images/news-bg.jpg');">
+            <div class="container">
+                <h1 class="page-hero__title">Новости и события</h1>
+            </div>
+        </section>
+
+        <section class="news">
+            <div class="container">
+                <div class="news__grid">
+                    <article class="news-article" id="news1">
+                        <div class="news-article__image">
+                            <img src="images/photo_2025-08-16_15-48-28.jpg" alt="Начало учебного года">
+                        </div>
+                        <div class="news-article__content">
+                            <time class="news-article__date" datetime="2023-09-01">1 сентября 2023</time>
+                            <h2 class="news-article__title">Торжественная линейка</h2>
+                            <div class="news-article__text">
+                                <p>1 сентября в нашей школе состоялась традиционная торжественная линейка, посвященная Дню знаний. В этом году наша школа распахнула двери для 50 первоклассников.</p>
+                                <p>С напутственными словами к ученикам обратились директор школы, представители администрации и выпускники прошлых лет. Особенно трогательным был момент, когда первоклассники прочитали свои первые школьные стихи.</p>
+                                <p>После линейки во всех классах прошли тематические уроки, посвященные важным событиям этого года.</p>
+                            </div>
+                            <div class="news-article__gallery">
+                                <img src="images/line1.jpg" alt="Линейка 1">
+                                <img src="images/line2.jpg" alt="Линейка 2">
+                                <img src="images/line3.jpg" alt="Линейка 3">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="news-article" id="news2">
+                        <div class="news-article__image">
+                            <img src="images/opendoorday.jpg" alt="День открытых дверей">
+                        </div>
+                        <div class="news-article__content">
+                            <time class="news-article__date" datetime="2023-08-30">30 августа 2023</time>
+                            <h2 class="news-article__title">День открытых дверей</h2>
+                            <div class="news-article__text">
+                                <p>30 августа в нашей школе прошел День открытых дверей для будущих учеников и их родителей. Гости смогли познакомиться с учителями, посетить учебные кабинеты и задать все интересующие вопросы.</p>
+                                <p>Особый интерес вызвали мастер-классы от наших педагогов, где дети смогли попробовать себя в различных видах деятельности.</p>
+                                <p>Мы благодарим всех, кто посетил наше мероприятие, и надеемся увидеть новых учеников 1 сентября!</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Другие новости -->
+                </div>
+
+            
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="index.html" class="logo footer__logo">
+                        <img src="images/logo.png" alt="Логотип школы" class="logo__img">
+                        <span class="logo__text">Современная школа</span>
+                    </a>
+                    <p class="footer__about">Качественное образование для вашего ребенка с индивидуальным подходом.</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <address class="footer__contacts">
+                        <p>г. Москва, ул. Образцова, 123</p>
+                        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                        <p><a href="mailto:info@school.ru">info@school.ru</a></p>
+                    </address>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Часы работы</h3>
+                    <p>Пн-Пт: 8:00 - 18:00</p>
+                    <p>Сб: 9:00 - 14:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Соцсети</h3>
+                    <div class="social">
+                        <a href="#" class="social__link" aria-label="ВКонтакте">VK</a>
+                        <a href="#" class="social__link" aria-label="Telegram">TG</a>
+                        <a href="#" class="social__link" aria-label="YouTube">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2023 Современная школа. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

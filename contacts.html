@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контактная информация и обратная связь.">
+    <title>Современная школа | Контакты</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Логотип школы" class="logo__img">
+                    <span class="logo__text">Современная школа</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link active">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">О школе</a></li>
+                        <li class="nav__item"><a href="teachers.html" class="nav__link">Учителя</a></li>
+                        <li class="nav__item"><a href="schedule.html" class="nav__link">Расписание</a></li>
+                        <li class="nav__item"><a href="news.html" class="nav__link">Новости</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                    <div class="burger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero" style="background-image: url('images/contacts-bg.jpg');">
+            <div class="container">
+                <h1 class="page-hero__title">Контакты</h1>
+            </div>
+        </section>
+
+        <section class="contacts">
+            <div class="container">
+                <div class="contacts__inner">
+                    <div class="contacts__info">
+                        <h2 class="section-title">Как нас найти</h2>
+                        <address class="contacts__address">
+                            <p><strong>Адрес:</strong> г. Москва, ул. Образцова, 123</p>
+                            <p><strong>Телефон:</strong> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                            <p><strong>Email:</strong> <a href="mailto:info@school.ru">info@school.ru</a></p>
+                            <p><strong>Часы работы:</strong> Пн-Пт: 8:00 - 18:00</p>
+                        </address>
+
+                        <h3 class="contacts__subtitle">Приемные часы директора</h3>
+                        <p>Вторник: 15:00 - 18:00</p>
+                        <p>Четверг: 10:00 - 12:00</p>
+                        <p>Запись на прием обязательна</p>
+
+                        <div class="contacts__social">
+                            <h3 class="contacts__subtitle">Мы в соцсетях</h3>
+                            <div class="social">
+                                <a href="#" class="social__link" aria-label="ВКонтакте">VK</a>
+                                <a href="#" class="social__link" aria-label="Telegram">TG</a>
+                                <a href="#" class="social__link" aria-label="YouTube">YT</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contacts__form">
+                        <h2 class="section-title">Обратная связь</h2>
+                        <form class="feedback-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Ваше имя</label>
+                                <input type="text" id="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Тема</label>
+                                <select id="subject" class="form-control" required>
+                                    <option value="" disabled selected>Выберите тему</option>
+                                    <option value="admission">Поступление</option>
+                                    <option value="questions">Вопросы по обучению</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Сообщение</label>
+                                <textarea id="message" class="form-control" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--gold btn--block">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="contacts__map">
+                    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A1234567890abcdef&amp;source=constructor" width="100%" height="400" frameborder="0"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="index.html" class="logo footer__logo">
+                        <img src="images/logo.png" alt="Логотип школы" class="logo__img">
+                        <span class="logo__text">Современная школа</span>
+                    </a>
+                    <p class="footer__about">Качественное образование для вашего ребенка с индивидуальным подходом.</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <address class="footer__contacts">
+                        <p>г. Москва, ул. Образцова, 123</p>
+                        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                        <p><a href="mailto:info@school.ru">info@school.ru</a></p>
+                    </address>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Часы работы</h3>
+                    <p>Пн-Пт: 8:00 - 18:00</p>
+                    <p>Сб: 9:00 - 14:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Соцсети</h3>
+                    <div class="social">
+                        <a href="#" class="social__link" aria-label="ВКонтакте">VK</a>
+                        <a href="#" class="social__link" aria-label="Telegram">TG</a>
+                        <a href="#" class="social__link" aria-label="YouTube">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2023 Современная школа. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

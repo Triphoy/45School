@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Наши преподаватели - профессионалы с большим опытом работы.">
+    <title>Современная школа | Учителя</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+</head>
+<body>
+   <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Логотип школы" class="logo__img">
+                    <span class="logo__text">Современная школа</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link active">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">О школе</a></li>
+                        <li class="nav__item"><a href="teachers.html" class="nav__link">Учителя</a></li>
+                        <li class="nav__item"><a href="schedule.html" class="nav__link">Расписание</a></li>
+                        <li class="nav__item"><a href="news.html" class="nav__link">Новости</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                    <div class="burger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero" style="background-image: url('images/Frame\ 2.jpg');">
+            <div class="container">
+                <h1 class="page-hero__title">Наши учителя</h1>
+            </div>
+        </section>
+
+        <section class="teachers">
+            <div class="container">
+                <h2 class="section-title">Педагогический состав</h2>
+                <p class="section-subtitle">Профессионалы с большим опытом работы и любовью к своему делу</p>
+                
+                <div class="teachers__filter">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="primary">Начальная школа</button>
+                    <button class="filter-btn" data-filter="middle">Средняя школа</button>
+                    <button class="filter-btn" data-filter="high">Старшая школа</button>
+                </div>
+                
+                <div class="teachers__grid">
+                    <div class="teacher-card" data-category="primary">
+                        <div class="teacher-card__image">
+                            <img src="images/teaherwman (1).jpg" alt="Иванова Мария Петровна">
+                        </div>
+                        <div class="teacher-card__content">
+                            <h3 class="teacher-card__name">Иванова Мария Петровна</h3>
+                            <p class="teacher-card__subject">Учитель начальных классов</p>
+                            <p class="teacher-card__bio">Опыт работы 15 лет. Высшая квалификационная категория. Автор методических пособий.</p>
+                            <div class="teacher-card__footer">
+                                <span class="teacher-card__experience">Стаж: 15 лет</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="teacher-card" data-category="middle">
+                        <div class="teacher-card__image">
+                            <img src="images/photo_2025-08-16_15-19-26 (1).jpg" alt="Петров Иван Сергеевич">
+                        </div>
+                        <div class="teacher-card__content">
+                            <h3 class="teacher-card__name">Петров Иван Сергеевич</h3>
+                            <p class="teacher-card__subject">Учитель математики</p>
+                            <p class="teacher-card__bio">Кандидат педагогических наук. Подготовил 20 победителей олимпиад.</p>
+                            <div class="teacher-card__footer">
+                                <span class="teacher-card__experience">Стаж: 22 года</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Другие учителя -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="index.html" class="logo footer__logo">
+                        <img src="images/logo.png" alt="Логотип школы" class="logo__img">
+                        <span class="logo__text">Современная школа</span>
+                    </a>
+                    <p class="footer__about">Качественное образование для вашего ребенка с индивидуальным подходом.</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Контакты</h3>
+                    <address class="footer__contacts">
+                        <p>г. Москва, ул. Образцова, 123</p>
+                        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                        <p><a href="mailto:info@school.ru">info@school.ru</a></p>
+                    </address>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Часы работы</h3>
+                    <p>Пн-Пт: 8:00 - 18:00</p>
+                    <p>Сб: 9:00 - 14:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Соцсети</h3>
+                    <div class="social">
+                        <a href="#" class="social__link" aria-label="ВКонтакте">VK</a>
+                        <a href="#" class="social__link" aria-label="Telegram">TG</a>
+                        <a href="#" class="social__link" aria-label="YouTube">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2023 Современная школа. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
